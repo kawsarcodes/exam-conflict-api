@@ -1,7 +1,8 @@
 {
   "department": "Computer Science & Engineering",
   "slug": "cse",
-  "lastUpdated": "2026-05-17",
+  "lastUpdated": "2026-12-19",
+  "term": "Spring 2027",
   "courses": [
     {
       "id": 1,
@@ -10,61 +11,9 @@
       "shortName": "Eng I",
       "day": "Day 1",
       "slot": "T1",
-      "prerequisite": "X"
-    },
-    {
-      "id": 2,
-      "code": "BDS 1201",
-      "title": "History of the Emergence of BDS",
-      "shortName": "History",
-      "day": "Day 6",
-      "slot": "T1",
-      "prerequisite": "X"
-    },
-    {
-      "id": 3,
-      "code": "CSE 1110",
-      "title": "Introduction to Computer Systems",
-      "shortName": "ICS",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "X"
-    },
-    {
-      "id": 4,
-      "code": "MATH 1151",
-      "title": "Fundamental Calculus",
-      "shortName": "Calculus",
-      "day": "Day 2",
-      "slot": "T2",
-      "prerequisite": "X"
-    },
-    {
-      "id": 5,
-      "code": "ENG 1013",
-      "title": "English II",
-      "shortName": "Eng II",
-      "day": "Day 1",
-      "slot": "T2",
-      "prerequisite": "ENG 1011"
-    },
-    {
-      "id": 6,
-      "code": "CSE 1111",
-      "title": "Structured Programming Language",
-      "shortName": "SPL",
-      "day": "Day 4",
-      "slot": "T2",
-      "prerequisite": "CSE 1110"
-    },
-    {
-      "id": 7,
-      "code": "CSE 1112",
-      "title": "Structured Programming Language Lab",
-      "shortName": "SPL Lab",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "CSE 1110"
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 1
     },
     {
       "id": 8,
@@ -73,52 +22,75 @@
       "shortName": "DM",
       "day": "Day 3",
       "slot": "T2",
-      "prerequisite": "X"
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 1
+    },
+    {
+      "id": 3,
+      "code": "CSE 1110",
+      "title": "Introduction to Computer Systems",
+      "shortName": "ICS",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "X",
+      "credit": 1,
+      "trimester": 1
+    },
+    {
+      "id": 4,
+      "code": "MATH 1151",
+      "title": "Fundamental Calculus",
+      "shortName": "Calculus",
+      "day": "Day 2",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 1
+    },
+    {
+      "id": 5,
+      "code": "ENG 1013",
+      "title": "English II",
+      "shortName": "Eng II",
+      "day": "Day 1",
+      "slot": "T2",
+      "prerequisite": "ENG 1011",
+      "credit": 3,
+      "trimester": 2
+    },
+    {
+      "id": 6,
+      "code": "CSE 1111",
+      "title": "Structured Programming Language",
+      "shortName": "SPL",
+      "day": "Day 4",
+      "slot": "T2",
+      "prerequisite": "CSE 1110",
+      "credit": 3,
+      "trimester": 2
+    },
+    {
+      "id": 7,
+      "code": "CSE 1112",
+      "title": "Structured Programming Language Lab",
+      "shortName": "SPL Lab",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "CSE 1110",
+      "credit": 1,
+      "trimester": 2
     },
     {
       "id": 9,
       "code": "MATH 2183",
       "title": "Calculus and Linear Algebra",
       "shortName": "Lin Alg",
-      "day": "Day 1",
+      "day": "Day 5",
       "slot": "T3",
-      "prerequisite": "MATH 1151"
-    },
-    {
-      "id": 10,
-      "code": "PHY 2105",
-      "title": "Physics",
-      "shortName": "Physics",
-      "day": "Day 7",
-      "slot": "T3",
-      "prerequisite": "X"
-    },
-    {
-      "id": 11,
-      "code": "PHY 2106",
-      "title": "Physics Lab",
-      "shortName": "Phy Lab",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "X"
-    },
-    {
-      "id": 12,
-      "code": "CSE 2215",
-      "title": "Data Structure and Algorithms I",
-      "shortName": "DSA I",
-      "day": "Day 4",
-      "slot": "T2",
-      "prerequisite": "CSE 1111"
-    },
-    {
-      "id": 13,
-      "code": "CSE 2216",
-      "title": "Data Structure and Algorithms I Lab",
-      "shortName": "DSA I Lab",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "CSE 1112"
+      "prerequisite": "MATH 1151",
+      "credit": 3,
+      "trimester": 2
     },
     {
       "id": 14,
@@ -127,79 +99,53 @@
       "shortName": "Geometry",
       "day": "Day 5",
       "slot": "T1",
-      "prerequisite": "MATH 1151"
+      "prerequisite": "MATH 1151",
+      "credit": 3,
+      "trimester": 3
     },
     {
-      "id": 15,
-      "code": "CSE 1325",
-      "title": "Digital Logic Design",
-      "shortName": "DLD",
-      "day": "Day 3",
+      "id": 10,
+      "code": "PHY 2105",
+      "title": "Physics",
+      "shortName": "Physics",
+      "day": "Day 7",
       "slot": "T3",
-      "prerequisite": "X"
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 3
     },
     {
-      "id": 16,
-      "code": "CSE 1326",
-      "title": "Digital Logic Design Lab",
-      "shortName": "DLD Lab",
+      "id": 11,
+      "code": "PHY 2106",
+      "title": "Physics Lab",
+      "shortName": "Phy Lab",
       "day": "N/A",
       "slot": "N/A",
-      "prerequisite": "X"
+      "prerequisite": "X",
+      "credit": 1,
+      "trimester": 3
     },
     {
-      "id": 17,
-      "code": "CSE 1115",
-      "title": "Object Oriented Programming",
-      "shortName": "OOP",
-      "day": "Day 6",
+      "id": 12,
+      "code": "CSE 2215",
+      "title": "Data Structure and Algorithms I",
+      "shortName": "DSA I",
+      "day": "Day 4",
       "slot": "T2",
-      "prerequisite": "CSE 2215"
+      "prerequisite": "CSE 1111",
+      "credit": 3,
+      "trimester": 3
     },
     {
-      "id": 18,
-      "code": "CSE 1116",
-      "title": "Object Oriented Programming Lab",
-      "shortName": "OOP Lab",
+      "id": 13,
+      "code": "CSE 2216",
+      "title": "Data Structure and Algorithms I Lab",
+      "shortName": "DSA I Lab",
       "day": "N/A",
       "slot": "N/A",
-      "prerequisite": "CSE 2216"
-    },
-    {
-      "id": 19,
-      "code": "MATH 2205",
-      "title": "Probability and Statistics",
-      "shortName": "Stats",
-      "day": "Day 2",
-      "slot": "T3",
-      "prerequisite": "MATH 1151"
-    },
-    {
-      "id": 20,
-      "code": "SOC 2101",
-      "title": "Society, Technology and Engineering",
-      "shortName": "Society",
-      "day": "Day 1",
-      "slot": "T3",
-      "prerequisite": "X"
-    },
-    {
-      "id": 21,
-      "code": "CSE 2217",
-      "title": "Data Structure and Algorithms II",
-      "shortName": "DSA II",
-      "day": "Day 5",
-      "slot": "T2",
-      "prerequisite": "CSE 2215"
-    },
-    {
-      "id": 22,
-      "code": "CSE 2218",
-      "title": "Data Structure and Algorithms II Lab",
-      "shortName": "DSA II Lab",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "CSE 2216"
+      "prerequisite": "CSE 1112",
+      "credit": 1,
+      "trimester": 3
     },
     {
       "id": 23,
@@ -208,43 +154,64 @@
       "shortName": "Circuits",
       "day": "Day 6",
       "slot": "T3",
-      "prerequisite": "X"
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 3
     },
     {
-      "id": 24,
-      "code": "CSE 3521",
-      "title": "Database Management Systems",
-      "shortName": "DBMS",
+      "id": 19,
+      "code": "MATH 2205",
+      "title": "Probability and Statistics",
+      "shortName": "Stats",
       "day": "Day 2",
-      "slot": "T1",
-      "prerequisite": "CSE 2215"
-    },
-    {
-      "id": 25,
-      "code": "CSE 3522",
-      "title": "Database Management Systems Lab",
-      "shortName": "DBMS Lab",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "CSE 2216"
-    },
-    {
-      "id": 26,
-      "code": "EEE 2123",
-      "title": "Electronics",
-      "shortName": "Electronics",
-      "day": "Day 6",
       "slot": "T3",
-      "prerequisite": "EEE 2113"
+      "prerequisite": "MATH 1151",
+      "credit": 3,
+      "trimester": 4
     },
     {
-      "id": 27,
-      "code": "EEE 2124",
-      "title": "Electronics Lab",
-      "shortName": "Elec Lab",
+      "id": 15,
+      "code": "CSE 1325",
+      "title": "Digital Logic Design",
+      "shortName": "DLD",
+      "day": "Day 3",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 4
+    },
+    {
+      "id": 16,
+      "code": "CSE 1326",
+      "title": "Digital Logic Design Lab",
+      "shortName": "DLD Lab",
       "day": "N/A",
       "slot": "N/A",
-      "prerequisite": "X"
+      "prerequisite": "X",
+      "credit": 1,
+      "trimester": 4
+    },
+    {
+      "id": 17,
+      "code": "CSE 1115",
+      "title": "Object Oriented Programming",
+      "shortName": "OOP",
+      "day": "Day 6",
+      "slot": "T2",
+      "prerequisite": "CSE 2215",
+      "credit": 3,
+      "trimester": 4
+    },
+    {
+      "id": 18,
+      "code": "CSE 1116",
+      "title": "Object Oriented Programming Lab",
+      "shortName": "OOP Lab",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "CSE 2216",
+      "credit": 1,
+      "trimester": 4
     },
     {
       "id": 28,
@@ -253,25 +220,86 @@
       "shortName": "Web",
       "day": "Day 7",
       "slot": "T1",
-      "prerequisite": "CSE 1115, CSE 1116"
+      "prerequisite": "CSE 1115, CSE 1116",
+      "credit": 3,
+      "trimester": 5
     },
     {
-      "id": 29,
-      "code": "CSE 3313",
-      "title": "Computer Architecture",
-      "shortName": "Comp Arch",
+      "id": 20,
+      "code": "SOC 2101",
+      "title": "Society, Technology and Engineering",
+      "shortName": "Society",
       "day": "Day 1",
       "slot": "T3",
-      "prerequisite": "CSE 1325"
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 5
     },
     {
-      "id": 30,
-      "code": "CSE 2118",
-      "title": "Advanced Object Oriented Lab",
-      "shortName": "Adv OOP",
+      "id": 21,
+      "code": "CSE 2217",
+      "title": "Data Structure and Algorithms II",
+      "shortName": "DSA II",
+      "day": "Day 5",
+      "slot": "T2",
+      "prerequisite": "CSE 2215",
+      "credit": 3,
+      "trimester": 5
+    },
+    {
+      "id": 22,
+      "code": "CSE 2218",
+      "title": "Data Structure and Algorithms II",
+      "shortName": "DSA II Lab",
       "day": "N/A",
       "slot": "N/A",
-      "prerequisite": "CSE 1116"
+      "prerequisite": "CSE 2216",
+      "credit": 1,
+      "trimester": 5
+    },
+    {
+      "id": 24,
+      "code": "CSE 3521",
+      "title": "Database Management Systems",
+      "shortName": "DBMS",
+      "day": "Day 2",
+      "slot": "T1",
+      "prerequisite": "CSE 2215",
+      "credit": 3,
+      "trimester": 6
+    },
+    {
+      "id": 25,
+      "code": "CSE 3522",
+      "title": "Database Management Systems Lab",
+      "shortName": "DBMS Lab",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "CSE 2216",
+      "credit": 1,
+      "trimester": 6
+    },
+    {
+      "id": 26,
+      "code": "EEE 2123",
+      "title": "Electronics",
+      "shortName": "Electronics",
+      "day": "Day 6",
+      "slot": "T3",
+      "prerequisite": "EEE 2113",
+      "credit": 3,
+      "trimester": 6
+    },
+    {
+      "id": 27,
+      "code": "EEE 2124",
+      "title": "Electronics Lab",
+      "shortName": "Elec Lab",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "X",
+      "credit": 1,
+      "trimester": 6
     },
     {
       "id": 31,
@@ -280,61 +308,31 @@
       "shortName": "Bio",
       "day": "Day 3",
       "slot": "T3",
-      "prerequisite": "X"
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 6
     },
     {
-      "id": 32,
-      "code": "CSE 3411",
-      "title": "System Analysis and Design",
-      "shortName": "SAD",
-      "day": "Day 5",
-      "slot": "T1",
-      "prerequisite": "CSE 3521"
-    },
-    {
-      "id": 33,
-      "code": "CSE 3412",
-      "title": "System Analysis and Design Lab",
-      "shortName": "SAD Lab",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "CSE 3522"
-    },
-    {
-      "id": 34,
-      "code": "CSE 4325",
-      "title": "Microprocessors and Interfacing",
-      "shortName": "Micro",
-      "day": "Day 2",
-      "slot": "T2",
-      "prerequisite": "CSE 3313"
-    },
-    {
-      "id": 35,
-      "code": "CSE 4326",
-      "title": "Microprocessors Lab",
-      "shortName": "Micro Lab",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "EEE 2124"
-    },
-    {
-      "id": 36,
-      "code": "CSE 3421",
-      "title": "Software Engineering",
-      "shortName": "SE",
-      "day": "Day 5",
+      "id": 29,
+      "code": "CSE 3313",
+      "title": "Computer Architecture",
+      "shortName": "Comp Arch",
+      "day": "Day 1",
       "slot": "T3",
-      "prerequisite": "CSE 3411"
+      "prerequisite": "CSE 1325",
+      "credit": 3,
+      "trimester": 7
     },
     {
-      "id": 37,
-      "code": "CSE 3422",
-      "title": "Software Engineering Lab",
-      "shortName": "SE Lab",
+      "id": 30,
+      "code": "CSE 2118",
+      "title": "Advanced Object Oriented",
+      "shortName": "Adv OOP",
       "day": "N/A",
       "slot": "N/A",
-      "prerequisite": "CSE 3412"
+      "prerequisite": "CSE 1116",
+      "credit": 1,
+      "trimester": 7
     },
     {
       "id": 38,
@@ -343,7 +341,9 @@
       "shortName": "AI",
       "day": "Day 3",
       "slot": "T1",
-      "prerequisite": "MATH 2205, CSE 2217"
+      "prerequisite": "MATH 2205, CSE 2217",
+      "credit": 3,
+      "trimester": 7
     },
     {
       "id": 39,
@@ -352,205 +352,75 @@
       "shortName": "AI Lab",
       "day": "N/A",
       "slot": "N/A",
-      "prerequisite": "MATH 2205, CSE 2218"
+      "prerequisite": "MATH 2205, CSE 2218",
+      "credit": 1,
+      "trimester": 7
     },
     {
-      "id": 40,
-      "code": "CSE 2233",
-      "title": "Theory of Computation",
-      "shortName": "TOC",
-      "day": "Day 7",
-      "slot": "T2",
-      "prerequisite": "X"
-    },
-    {
-      "id": 41,
-      "code": "PMG 4101",
-      "title": "Project Management",
-      "shortName": "PM",
-      "day": "Day 3",
-      "slot": "T2",
-      "prerequisite": "CSE 3411"
-    },
-    {
-      "id": 42,
-      "code": "CSE 3711",
-      "title": "Computer Networks",
-      "shortName": "CN",
-      "day": "Day 4",
-      "slot": "T3",
-      "prerequisite": "CSE 2217"
-    },
-    {
-      "id": 43,
-      "code": "CSE 3712",
-      "title": "Computer Networks Lab",
-      "shortName": "CN Lab",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "X"
-    },
-    {
-      "id": 44,
-      "code": "CSE 4509",
-      "title": "Operating Systems",
-      "shortName": "OS",
-      "day": "Day 1",
-      "slot": "T1",
-      "prerequisite": "CSE 2217, CSE 3313"
-    },
-    {
-      "id": 45,
-      "code": "CSE 4510",
-      "title": "Operating Systems Laboratory",
-      "shortName": "OS Lab",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "CSE 2218"
-    },
-    {
-      "id": 46,
-      "code": "CSE 4531",
-      "title": "Computer Security",
-      "shortName": "Security",
-      "day": "Day 6",
-      "slot": "T3",
-      "prerequisite": "CSE 3711, CSE 4509"
-    },
-    {
-      "id": 47,
-      "code": "EEE 4261",
-      "title": "Green Computing",
-      "shortName": "Green Comp",
+      "id": 32,
+      "code": "CSE 3411",
+      "title": "System Analysis and Design",
+      "shortName": "SAD",
       "day": "Day 5",
       "slot": "T1",
-      "prerequisite": "X"
+      "prerequisite": "CSE 3521",
+      "credit": 3,
+      "trimester": 7
     },
     {
-      "id": 48,
-      "code": "CSE 4611",
-      "title": "Compiler Design",
-      "shortName": "Compiler",
-      "day": "Day 4",
-      "slot": "T1",
-      "prerequisite": "CSE 2233"
+      "id": 33,
+      "code": "CSE 3412",
+      "title": "System Analysis and Design Lab",
+      "shortName": "SAD Lab",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "CSE 3522",
+      "credit": 1,
+      "trimester": 7
     },
     {
-      "id": 49,
-      "code": "CSE 4621",
-      "title": "Computer Graphics",
-      "shortName": "Graphics",
+      "id": 34,
+      "code": "CSE 4325",
+      "title": "Microprocessors and Microcontrollers",
+      "shortName": "Micro",
       "day": "Day 2",
-      "slot": "T1",
-      "prerequisite": "MATH 2183, MATH 2201"
-    },
-    {
-      "id": 50,
-      "code": "GED OPT1",
-      "title": "General Education Optional I",
-      "shortName": "GED I",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "X"
-    },
-    {
-      "id": 51,
-      "code": "GED OPT2",
-      "title": "General Education Optional II",
-      "shortName": "GED II",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "X"
-    },
-    {
-      "id": 52,
-      "code": "GED OPT3",
-      "title": "General Education Optional III",
-      "shortName": "GED III",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "X"
-    },
-    {
-      "id": 53,
-      "code": "CSE 4000 A",
-      "title": "Final Year Design Project I",
-      "shortName": "FYDP I",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "Minimum Completed Credit 85"
-    },
-    {
-      "id": 54,
-      "code": "CSE 4000 B",
-      "title": "Final Year Design Project II",
-      "shortName": "FYDP II",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "CSE 4000 A"
-    },
-    {
-      "id": 55,
-      "code": "CSE 4000 C",
-      "title": "Final Year Design Project III",
-      "shortName": "FYDP III",
-      "day": "N/A",
-      "slot": "N/A",
-      "prerequisite": "CSE 4000 A & CSE 4000 B"
-    },
-    {
-      "id": 56,
-      "code": "ECO 4101",
-      "title": "Economics",
-      "shortName": "Economics",
-      "day": "Day 6",
-      "slot": "T1",
-      "prerequisite": "X"
-    },
-    {
-      "id": 57,
-      "code": "ACT 2111",
-      "title": "Financial and Managerial Accounting",
-      "shortName": "Accounting",
-      "day": "Day 2",
-      "slot": "T3",
-      "prerequisite": "X"
-    },
-    {
-      "id": 58,
-      "code": "IPE 3401",
-      "title": "Industrial and Operational Management",
-      "shortName": "IOM",
-      "day": "Day 1",
-      "slot": "T1",
-      "prerequisite": "X"
-    },
-    {
-      "id": 59,
-      "code": "CSE 4783",
-      "title": "Cryptography",
-      "shortName": "Crypto",
-      "day": "Day 6",
       "slot": "T2",
-      "prerequisite": "CSE 4531"
+      "prerequisite": "CSE 3313",
+      "credit": 3,
+      "trimester": 8
     },
     {
-      "id": 60,
-      "code": "CSE 4777",
-      "title": "Network Security",
-      "shortName": "Net Sec",
-      "day": "Day 3",
-      "slot": "T3",
-      "prerequisite": "CSE 4531"
-    },
-    {
-      "id": 61,
-      "code": "CSE 4587",
-      "title": "Cloud Computing",
-      "shortName": "Cloud",
+      "id": 35,
+      "code": "CSE 4326",
+      "title": "Microprocessors and Microcontrollers",
+      "shortName": "Micro Lab",
       "day": "N/A",
       "slot": "N/A",
-      "prerequisite": "CSE 4509, CSE 3711"
+      "prerequisite": "EEE 2124",
+      "credit": 1,
+      "trimester": 8
+    },
+    {
+      "id": 36,
+      "code": "CSE 3421",
+      "title": "Software Engineering",
+      "shortName": "SE",
+      "day": "Day 5",
+      "slot": "T3",
+      "prerequisite": "CSE 3411",
+      "credit": 3,
+      "trimester": 8
+    },
+    {
+      "id": 37,
+      "code": "CSE 3422",
+      "title": "Software Engineering Lab",
+      "shortName": "SE Lab",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "CSE 3412",
+      "credit": 1,
+      "trimester": 8
     },
     {
       "id": 62,
@@ -559,34 +429,262 @@
       "shortName": "ML",
       "day": "Day 1",
       "slot": "T3",
-      "prerequisite": "CSE 3811, CSE 3812, MATH 2183"
+      "prerequisite": "CSE 3811, CSE 3812",
+      "credit": 3,
+      "trimester": 8
     },
     {
-      "id": 63,
-      "code": "CSE 4817",
-      "title": "Big Data Analytics",
-      "shortName": "Big Data",
+      "id": 40,
+      "code": "CSE 2233",
+      "title": "Theory of Computation",
+      "shortName": "TOC",
+      "day": "Day 7",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 9
+    },
+    {
+      "id": 50,
+      "code": "GED OPT1",
+      "title": "General Education Optional-I",
+      "shortName": "GED I",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 9
+    },
+    {
+      "id": 41,
+      "code": "PMG 4101",
+      "title": "Project Management",
+      "shortName": "PM",
+      "day": "Day 3",
+      "slot": "T2",
+      "prerequisite": "CSE 3411",
+      "credit": 3,
+      "trimester": 9
+    },
+    {
+      "id": 42,
+      "code": "CSE 3711",
+      "title": "Computer Networks",
+      "shortName": "CN",
+      "day": "Day 4",
+      "slot": "T3",
+      "prerequisite": "CSE 2217",
+      "credit": 3,
+      "trimester": 9
+    },
+    {
+      "id": 43,
+      "code": "CSE 3712",
+      "title": "Computer Networks Lab",
+      "shortName": "CN Lab",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "X",
+      "credit": 1,
+      "trimester": 9
+    },
+    {
+      "id": 46,
+      "code": "CSE 4531",
+      "title": "Computer Security",
+      "shortName": "Security",
+      "day": "Day 6",
+      "slot": "T3",
+      "prerequisite": "CSE 3711, CSE 4509",
+      "credit": 3,
+      "trimester": 10
+    },
+    {
+      "id": 53,
+      "code": "CSE 4000 A",
+      "title": "Final Year Design Project - I",
+      "shortName": "FYDP I",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "Minimum 85 credits",
+      "credit": 2,
+      "trimester": 10
+    },
+    {
+      "id": 44,
+      "code": "CSE 4509",
+      "title": "Operating Systems",
+      "shortName": "OS",
+      "day": "Day 1",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 10
+    },
+    {
+      "id": 45,
+      "code": "CSE 4510",
+      "title": "Operating Systems Laboratory",
+      "shortName": "OS Lab",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "X",
+      "credit": 1,
+      "trimester": 10
+    },
+    {
+      "id": 51,
+      "code": "GED OPT2",
+      "title": "General Education Optional – II",
+      "shortName": "GED II",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 11
+    },
+    {
+      "id": 54,
+      "code": "CSE 4000 B",
+      "title": "Final Year Design Project - II",
+      "shortName": "FYDP II",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "CSE 4000 A",
+      "credit": 2,
+      "trimester": 11
+    },
+    {
+      "id": 47,
+      "code": "EEE 4261",
+      "title": "Green Computing",
+      "shortName": "Green Comp",
+      "day": "Day 5",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 11
+    },
+    {
+      "id": 55,
+      "code": "CSE 4000 C",
+      "title": "Final Year Design Project - III",
+      "shortName": "FYDP III",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "CSE 4000 A & CSE 4000 B",
+      "credit": 2,
+      "trimester": 12
+    },
+    {
+      "id": 52,
+      "code": "GED OPT3",
+      "title": "General Education Optional – III",
+      "shortName": "GED III",
+      "day": "N/A",
+      "slot": "N/A",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": 12
+    },
+    {
+      "id": 75,
+      "code": "GED 1005",
+      "title": "Engineering",
+      "shortName": "Engineering",
+      "day": "Day 1",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": "GED"
+    },
+    {
+      "id": 56,
+      "code": "ECO 4101",
+      "title": "Economics",
+      "shortName": "Economics",
+      "day": "Day 6",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": "GED"
+    },
+    {
+      "id": 58,
+      "code": "IPE 3401",
+      "title": "Industrial and Operational",
+      "shortName": "IOM",
+      "day": "Day 1",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": "GED"
+    },
+    {
+      "id": 57,
+      "code": "ACT 2111",
+      "title": "Financial and Managerial Accounting",
+      "shortName": "Accounting",
+      "day": "Day 2",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": "GED"
+    },
+    {
+      "id": 76,
+      "code": "TEC 2499",
+      "title": "Technology Entrepreneurship",
+      "shortName": "Tech Ent",
+      "day": "Day 3",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": "GED"
+    },
+    {
+      "id": 59,
+      "code": "CSE 4125",
+      "title": "Ethical Hacking and Network Defense",
+      "shortName": "Ethical Hacking",
+      "day": "Day 1",
+      "slot": "T3",
+      "prerequisite": "CSE 4531",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 60,
+      "code": "CSE 4121",
+      "title": "Security Monitoring",
+      "shortName": "Sec Monitoring",
+      "day": "Day 2",
+      "slot": "T1",
+      "prerequisite": "CSE 4531",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 77,
+      "code": "CSE 4777",
+      "title": "Network Security",
+      "shortName": "Net Sec",
+      "day": "Day 3",
+      "slot": "T3",
+      "prerequisite": "CSE 4531",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 61,
+      "code": "CSE 4587",
+      "title": "Cloud Computing",
+      "shortName": "Cloud",
       "day": "Day 5",
       "slot": "T3",
-      "prerequisite": "CSE 4889"
-    },
-    {
-      "id": 64,
-      "code": "CSE 4893",
-      "title": "Introduction to Bioinformatics",
-      "shortName": "Bioinfo",
-      "day": "Day 4",
-      "slot": "T3",
-      "prerequisite": "CSE 4889"
-    },
-    {
-      "id": 65,
-      "code": "CSE 4883",
-      "title": "Digital Image Processing",
-      "shortName": "DIP",
-      "day": "Day 4",
-      "slot": "T1",
-      "prerequisite": "CSE 4889"
+      "prerequisite": "CSE 4509, CSE 3711",
+      "credit": 3,
+      "trimester": "Elective"
     },
     {
       "id": 66,
@@ -595,7 +693,9 @@
       "shortName": "HCI",
       "day": "Day 3",
       "slot": "T1",
-      "prerequisite": "X"
+      "prerequisite": "Minimum Completed Credit 70",
+      "credit": 3,
+      "trimester": "Elective"
     },
     {
       "id": 67,
@@ -604,7 +704,9 @@
       "shortName": "Architecture",
       "day": "Day 4",
       "slot": "T2",
-      "prerequisite": "X"
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": "Elective"
     },
     {
       "id": 68,
@@ -613,7 +715,9 @@
       "shortName": "Mobile",
       "day": "Day 6",
       "slot": "T3",
-      "prerequisite": "CSE 4165"
+      "prerequisite": "CSE 4165",
+      "credit": 3,
+      "trimester": "Elective"
     },
     {
       "id": 69,
@@ -622,43 +726,9 @@
       "shortName": "QA",
       "day": "Day 7",
       "slot": "T3",
-      "prerequisite": "CSE 3421"
-    },
-    {
-      "id": 70,
-      "code": "CSE 4379",
-      "title": "Real-time Embedded Systems",
-      "shortName": "Embedded",
-      "day": "Day 1",
-      "slot": "T2",
-      "prerequisite": "CSE 4325"
-    },
-    {
-      "id": 71,
-      "code": "CSE 4945",
-      "title": "UI: Concepts and Design",
-      "shortName": "UI Design",
-      "day": "Day 1",
-      "slot": "T2",
-      "prerequisite": "X"
-    },
-    {
-      "id": 72,
-      "code": "CSE 4891",
-      "title": "Data Mining",
-      "shortName": "Data Mining",
-      "day": "Day 7",
-      "slot": "T1",
-      "prerequisite": "X"
-    },
-    {
-      "id": 73,
-      "code": "CSE 3715",
-      "title": "Data Communication",
-      "shortName": "Data Comm",
-      "day": "Day 1",
-      "slot": "T1",
-      "prerequisite": "X"
+      "prerequisite": "CSE 3421",
+      "credit": 3,
+      "trimester": "Elective"
     },
     {
       "id": 74,
@@ -667,7 +737,108 @@
       "shortName": "VLSI",
       "day": "Day 4",
       "slot": "T1",
-      "prerequisite": "X"
+      "prerequisite": "CSE 4327",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 70,
+      "code": "CSE 4379",
+      "title": "Real-time Embedded Systems",
+      "shortName": "Embedded",
+      "day": "Day 2",
+      "slot": "T1",
+      "prerequisite": "CSE 4325",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 78,
+      "code": "CSE 4337",
+      "title": "Robotics",
+      "shortName": "Robotics",
+      "day": "Day 5",
+      "slot": "T3",
+      "prerequisite": "CSE 4325",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 79,
+      "code": "CSE 4813",
+      "title": "Deep Learning",
+      "shortName": "Deep Learning",
+      "day": "Day 1",
+      "slot": "T3",
+      "prerequisite": "CSE 4889",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 71,
+      "code": "CSE 4815",
+      "title": "Generative AI",
+      "shortName": "Generative AI",
+      "day": "Day 7",
+      "slot": "T2",
+      "prerequisite": "CSE 4889",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 63,
+      "code": "CSE 4817",
+      "title": "Big Data Analytics",
+      "shortName": "Big Data",
+      "day": "Day 5",
+      "slot": "T3",
+      "prerequisite": "CSE 4889",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 65,
+      "code": "CSE 4883",
+      "title": "Digital Image Processing",
+      "shortName": "DIP",
+      "day": "Day 4",
+      "slot": "T1",
+      "prerequisite": "CSE 4889",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 80,
+      "code": "CSE 4811",
+      "title": "Natural Language Processing",
+      "shortName": "NLP",
+      "day": "Day 4",
+      "slot": "T1",
+      "prerequisite": "CSE 4889",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 81,
+      "code": "CSE 4133",
+      "title": "Business Intelligence",
+      "shortName": "Business Intel",
+      "day": "Day 6",
+      "slot": "T3",
+      "prerequisite": "CSE 3411",
+      "credit": 3,
+      "trimester": "Elective"
+    },
+    {
+      "id": 82,
+      "code": "CSE 4949",
+      "title": "IT Audit: Concepts and Practice",
+      "shortName": "IT Audit",
+      "day": "Day 3",
+      "slot": "T3",
+      "prerequisite": "CSE 3421",
+      "credit": 3,
+      "trimester": "Elective"
     }
   ]
 }
