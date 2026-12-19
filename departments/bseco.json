@@ -1,6 +1,316 @@
 {
   "department": "Bachelor of Science in Economics",
   "slug": "bseco",
-  "lastUpdated": "2026-05-11",
-  "courses": []
+  "lastUpdated": "2026-12-19",
+  "term": "Spring 2027",
+  "courses": [
+    {
+      "id": 1,
+      "code": "QNT 2105",
+      "title": "Mathematics for Business Decision",
+      "shortName": "Math Decision",
+      "day": "Day 1",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 2,
+      "code": "ECO 3361",
+      "title": "Health Economics",
+      "shortName": "Health Econ",
+      "day": "Day 1",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 3,
+      "code": "ENG 1207",
+      "title": "Intensive English II (if offered)",
+      "shortName": "Intensive Eng II",
+      "day": "Day 1",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 4,
+      "code": "ENG 1013 / ENG 1204",
+      "title": "English II / Composition and Communication Skills",
+      "shortName": "Eng II / CCS",
+      "day": "Day 1",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 5,
+      "code": "ENG 1105",
+      "title": "Intensive English I (if offered)",
+      "shortName": "Intensive Eng I",
+      "day": "Day 1",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 6,
+      "code": "ENG 1011 / ENG 1101",
+      "title": "English I / Basic English",
+      "shortName": "Eng I / Basic Eng",
+      "day": "Day 1",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 7,
+      "code": "ECO 3335",
+      "title": "Natural Resource Economics",
+      "shortName": "Nat Res Econ",
+      "day": "Day 1",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 8,
+      "code": "ECO 1303",
+      "title": "Mathematics for Business and Economics I",
+      "shortName": "Math Bus Econ I",
+      "day": "Day 2",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 9,
+      "code": "ECO 2303",
+      "title": "Mathematics for Business and Economics II",
+      "shortName": "Math Bus Econ II",
+      "day": "Day 2",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 10,
+      "code": "ECO 4375",
+      "title": "History of Economic Thought",
+      "shortName": "HET",
+      "day": "Day 2",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 11,
+      "code": "SOC 1105",
+      "title": "Sociology and Psychology",
+      "shortName": "Soc & Psych",
+      "day": "Day 3",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 12,
+      "code": "ECO 4386",
+      "title": "Energy Economics and Policy",
+      "shortName": "Energy Econ",
+      "day": "Day 3",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 13,
+      "code": "ECO 3350",
+      "title": "Development Economics",
+      "shortName": "Dev Econ",
+      "day": "Day 3",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 14,
+      "code": "CST 1206",
+      "title": "Computer Applications",
+      "shortName": "Comp Apps",
+      "day": "Day 4",
+      "slot": "T1/T2/T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 15,
+      "code": "ECO 4345",
+      "title": "Poverty Alleviation and Microfinance",
+      "shortName": "Poverty & Microfin",
+      "day": "Day 4",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 16,
+      "code": "ECO 4392",
+      "title": "Law and Economics",
+      "shortName": "Law & Econ",
+      "day": "Day 5",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 17,
+      "code": "ECO 1334",
+      "title": "Statistics for Business and Economics I",
+      "shortName": "Stats Bus Econ I",
+      "day": "Day 5",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 18,
+      "code": "BDS 1201",
+      "title": "History of the Emergence of Bangladesh",
+      "shortName": "BD History",
+      "day": "Day 6",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 19,
+      "code": "QNT 1202",
+      "title": "Basic Statistics",
+      "shortName": "Basic Stats",
+      "day": "Day 6",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 20,
+      "code": "QNT 3307",
+      "title": "Applied Business Statistics",
+      "shortName": "Applied Bus Stats",
+      "day": "Day 6",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 21,
+      "code": "ECO 1374",
+      "title": "Statistics for Business and Economics II",
+      "shortName": "Stats Bus Econ II",
+      "day": "Day 6",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 22,
+      "code": "ECO 3370",
+      "title": "Econometrics I",
+      "shortName": "Econometrics I",
+      "day": "Day 6",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 23,
+      "code": "ECO 4360",
+      "title": "Managerial Economics",
+      "shortName": "Managerial Econ",
+      "day": "Day 6",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 24,
+      "code": "ECO 1301",
+      "title": "Introduction to Microeconomics",
+      "shortName": "Intro Micro",
+      "day": "Day 7",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 25,
+      "code": "ECO 2302 / ECO 2305 / ECO 2315",
+      "title": "Intermediate Macroeconomic Theory I / Intermediate Macroeconomics / Intermediate Macroeconomics I",
+      "shortName": "Inter Macro I",
+      "day": "Day 7",
+      "slot": "T3",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 26,
+      "code": "ECO 1302",
+      "title": "Introduction to Macroeconomics",
+      "shortName": "Intro Macro",
+      "day": "Day 7",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 27,
+      "code": "ECO 3302 / ECO 3304",
+      "title": "Intermediate Macroeconomics II / Intermediate Macroeconomic Theory II",
+      "shortName": "Inter Macro II",
+      "day": "Day 7",
+      "slot": "T2",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    },
+    {
+      "id": 28,
+      "code": "QNT 1104",
+      "title": "Basic Mathematics",
+      "shortName": "Basic Math",
+      "day": "Day 7",
+      "slot": "T1",
+      "prerequisite": "X",
+      "credit": 3,
+      "trimester": null
+    }
+  ]
 }
